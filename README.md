@@ -81,3 +81,4 @@ The Student Dropout Prediction System is a data-driven project that identifies s
 👩‍💻 Author
 
 S. Krithika
+ https://github.com/krithika1104
